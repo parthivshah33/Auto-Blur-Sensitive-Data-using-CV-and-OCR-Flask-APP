@@ -1,0 +1,49 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="HtmlUnknownTag" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="myValues">
+        <value>
+          <list size="7">
+            <item index="0" class="java.lang.String" itemvalue="nobr" />
+            <item index="1" class="java.lang.String" itemvalue="noembed" />
+            <item index="2" class="java.lang.String" itemvalue="comment" />
+            <item index="3" class="java.lang.String" itemvalue="noscript" />
+            <item index="4" class="java.lang.String" itemvalue="embed" />
+            <item index="5" class="java.lang.String" itemvalue="script" />
+            <item index="6" class="java.lang.String" itemvalue="style" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+    <inspection_tool class="PyShadowingBuiltinsInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredNames">
+        <list>
+          <option value="next" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="flask.app.Flask.configer" />
+          <option value="main.*" />
+          <option value="django.views.index" />
+          <option value="mysite.mysite.views.djtext" />
+          <option value="mysite.mysite.views.analyzed" />
+          <option value="mysite.mysite.views.ditected_puncs" />
+          <option value="mysite.mysite.views.removepunc" />
+          <option value="mysite.mysite.views.capfirst" />
+          <option value="mac.shop.models.Products.objects" />
+          <option value="mac.shop.models.Products.Object" />
+          <option value="users.forms.CustomUserCreationForm" />
+          <option value="aayumitra.am.models.Doctor.objects" />
+          <option value="Lawyer_dot_com.Lawyer_dot_com.settings.apnalawyer" />
+          <option value="apnalawyer.apnalawyer_app.models.Lawyer.objects" />
+          <option value="web_scrape_amazon.webdriver" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

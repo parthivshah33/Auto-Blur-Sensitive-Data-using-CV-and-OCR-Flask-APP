@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Upload your File and Get your File</title>
+    </head>
+    <body>
+        {% if submit %}
+            <a href="{{path}}" download onclick id="download">Download</a>
+            <span>{{path}}</span>
+        {% else %}
+            <form action="/upload" method="POST" enctype="multipart/form-data">
+                <input type="file" name="file"/> <br/><br/>
+                <input type="submit" />
+                <span>Upload PDF</span>
+            {% endif %}
+        </form>
+    </body>
+    <script type="text/javascript">
+    
+    // // setTimeout(
+    // //      console.log("triggered"),
+    // //      document.getElementByID('download').click(),5000);
+
+
+      // this function automatically click download button after page reload or opened in 1 seconds
+      window.onload=setTimeout(document.getElementById('download').click(),500);
+
+
+      // this function redirects user to index page after 3 seconds
+    setTimeout(document.getElementById("download").onclick = function () {
+    location.href = "/";
+    },3000);
+    
+    </script>
+</html>
